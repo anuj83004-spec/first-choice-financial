@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>First Choice Financial Services</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f6f9;
+}
+header{
+    background:#0b3c5d;
+    color:#fff;
+    text-align:center;
+    padding:40px 20px;
+}
+header h1{
+    margin:0;
+    font-size:32px;
+}
+header p{
+    margin:10px 0;
+}
+.btn{
+    display:inline-block;
+    margin:10px;
+    padding:12px 20px;
+    background:#25D366;
+    color:#fff;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+.call{
+    background:#007bff;
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px;
+}
+h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:15px;
+}
+.box{
+    background:#fff;
+    padding:20px;
+    text-align:center;
+    border-radius:5px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+.form-box{
+    background:#fff;
+    max-width:500px;
+    margin:auto;
+    padding:30px;
+    border-radius:5px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+input,select,button{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+button{
+    background:#28a745;
+    color:#fff;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+footer{
+    background:#0b3c5d;
+    color:#fff;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>First Choice Financial Services</h1>
+    <p>Your Trusted Loan Partner</p>
+    <a class="btn" href="https://wa.me/919999999999">Chat on WhatsApp</a>
+    <a class="btn call" href="tel:9999999999">Call Now</a>
+</header>
+
+<section>
+    <h2>Our Loan Services</h2>
+    <div class="services">
+        <div class="box">Personal Loan</div>
+        <div class="box">Business Loan</div>
+        <div class="box">Home Loan</div>
+        <div class="box">Loan Against Property</div>
+        <div class="box">MSME Loan</div>
+        <div class="box">Working Capital</div>
+    </div>
+</section>
+
+<section>
+    <h2>Loan Enquiry</h2>
+    <div class="form-box">
+        <form onsubmit="sendWhatsApp(); return false;">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="tel" id="mobile" placeholder="Mobile Number" required>
+            <select id="loan">
+                <option>Personal Loan</option>
+                <option>Business Loan</option>
+                <option>Home Loan</option>
+                <option>Loan Against Property</option>
+            </select>
+            <button type="submit">Submit Enquiry</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    © 2026 First Choice Financial Services | All Rights Reserved
+</footer>
+
+<script>
+function sendWhatsApp(){
+    var name = document.getElementById("name").value;
+    var mobile = document.getElementById("mobile").value;
+    var loan = document.getElementById("loan").value;
+
+    var msg = "New Loan Enquiry%0A"
+            + "Name: " + name + "%0A"
+            + "Mobile: " + mobile + "%0A"
+            + "Loan Type: " + loan;
+
+    window.open("https://wa.me/919999999999?text=" + msg, "_blank");
+}
+</script>
+
+</body>
+</html>
